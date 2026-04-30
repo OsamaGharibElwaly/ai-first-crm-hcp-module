@@ -1,0 +1,10 @@
+﻿fastapi
+uvicorn[standard]
+pydantic
+sqlalchemy
+alembic
+python-dotenv
+langgraph
+langchain
+langchain-groq
+psycopg2-binary
